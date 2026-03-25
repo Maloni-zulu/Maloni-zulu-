@@ -1,2 +1,7 @@
-# Maloni-zulu-
-My awesome subject 
+MALONI ZULU 
+20250520703 
+ICT 113
+C programming 
+
+
+
